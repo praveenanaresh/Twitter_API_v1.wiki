@@ -1,0 +1,4 @@
+Welcome to the Twitter_API_v1 wiki!
+
+Twitter is a widely used social media platform, which connects people across the globe and acts as a popular platform to share opinion about things happening around the world. Twitter currently has more than 330 million users. One of the many features that twitter offers to its users is hash-tagging a topic. This creates a trend over a topic. Hashtags ‘#’ also allows people to easily follow topics they are interested in. Analyzing twitter hashtag trend provides an insight on current social or behavioral trends on a given topic.  
+In this project, I am developing a proof-of-concept twitter hashtag analytics and using #MeToo as the test case, plan to gather all the tweets that are #MeToo, analyze the data, and produce informative visualizations, such as heat-maps and etc. 
